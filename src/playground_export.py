@@ -4,7 +4,7 @@ It writes one folder with the page, ``data.json`` (the test patches with the sto
 beforehand by the three models), the pictures, and a small thumbnail of every patch. The page works from these files alone: the free form, which needs the models,
 says so. The pictures are numbered; no file name, case name or path of the dataset is written (the folder is checked for them before the command ends).
 
-    uv run python -m src.playground_export --results ../ndb_ufes_data_organizer/results/experiments/experiment_2 --out ../../oscc-playground/site
+    uv run python -m src.playground_export --results ../ndb_ufes_data_organizer/results/experiments/experiment_2 --out ../../oscc-playground/site/playground
 
 With ``--bundle <repository of the site>`` it also copies what the container needs to classify a crop drawn by hand: the code that rebuilds a model from its checkpoint
 (``src/checkpoint.py`` and ``src/models``) and the three checkpoints (``models/<model>.pt``, about 650 MB: keep them out of git).
